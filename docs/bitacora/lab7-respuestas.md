@@ -50,7 +50,7 @@ CÓMO SE RELLENA
 1. PLAN_HASH_VALUE y lecturas del lunes, del martes y con la línea base.
 2. ¿Qué hizo la evolución con el plan nuevo y por qué? ¿Qué queda pendiente para que no vuelva a pasar?
 
-## Parte G · Incidente 1 · INC-6NN
+## Parte G · Incidente 1 · INC-607
 - **Síntoma (con números):**
 - **Playbook y pasos seguidos (herramientas y vistas):**
 - **Causa raíz:**
@@ -58,7 +58,7 @@ CÓMO SE RELLENA
 - **Verificación (archivo de evidencia con todo OK):**
 - **Prevención (qué evitaría que se repita):**
 
-## Parte G · Incidente 2 · INC-6NN
+## Parte G · Incidente 2 · INC-609
 - **Síntoma (con números):**
 - **Playbook y pasos seguidos (herramientas y vistas):**
 - **Causa raíz:**
@@ -66,7 +66,7 @@ CÓMO SE RELLENA
 - **Verificación (archivo de evidencia con todo OK):**
 - **Prevención (qué evitaría que se repita):**
 
-## Parte G · Incidente 3 · INC-6NN
+## Parte G · Incidente 3 · INC-612
 - **Síntoma (con números):**
 - **Playbook y pasos seguidos (herramientas y vistas):**
 - **Causa raíz:**
