@@ -1,0 +1,43 @@
+== EVIDENCIA alumno=E040 hora=2026-12-06T14:40:23Z origen=t6/salud
+== EVIDENCIA contenedor=6238ae479081 dbid=1509902213 arranque=2026-12-06T14:35:06 scn=9379119
+== 1 · Carga frente a capacidad: AAS por minuto (V$CON_SYSMETRIC_HISTORY) y CPU_COUNT ==
+
+MINUT        AAS
+----- ----------
+14:36          0
+14:37          0
+14:38          0
+14:39          0
+14:40        .02
+
+SEMAFORO
+----------------------------------------------------------------------------------------------------
+VERDE    AAS máximo 0 con CPU_COUNT 2: hay holgura
+== 2 · En qué se va el tiempo (ASH, muestras de 1 s de sesiones activas de esta PDB) ==
+
+WAIT_CLASS     EVENTO                                     MUESTRAS    PCT
+-------------- ---------------------------------------- ---------- ------
+User I/O       direct path write                                11   64.7
+CPU            ON CPU                                            4   23.5
+User I/O       db file scattered read                            1    5.9
+User I/O       Disk file operations I/O                          1    5.9
+== 3 · Quién lo consume: SQL_ID y módulo con más muestras ==
+
+SQL_ID        MODULE           ACTION           MUESTRAS    PCT TEXTO
+------------- ---------------- -------------- ---------- ------ --------------------------------------------
+5x1tm1c4p6xcu sqlplus@6238ae47                         5   31.3 CREATE INDEX t6.ix_t6_ped_cliente ON t6.pedi
+              9081 (TNS V1-V3)
+
+2cwpmr1krubaq sqlplus@6238ae47                         4   25.0 ALTER TABLE t6.pedido  ADD CONSTRAINT pk_t6_
+              9081 (TNS V1-V3)
+
+c1swnp4n3x974 sqlplus@6238ae47                         3   18.8 CREATE INDEX t6.ix_t6_ped_fecha   ON t6.pedi
+              9081 (TNS V1-V3)
+
+3g1848kc8ku6r sqlplus@6238ae47                         1    6.3 CREATE TABLE t6.pedido NOLOGGING TABLESPACE
+              9081 (TNS V1-V3)
+
+gv5ak281vfvsa sqlplus@6238ae47                         1    6.3
+              9081 (TNS V1-V3)
+
+-- Siguiente paso: con el SQL_ID de arriba, «t6 plan SQL_ID» (playbook PB-2). Con esperas de una sola clase, PB-1 rama 2.
