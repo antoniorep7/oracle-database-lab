@@ -1,0 +1,11 @@
+== EVIDENCIA alumno=E040 hora=2026-12-06T15:59:12Z origen=t6/plan
+== EVIDENCIA contenedor=6238ae479081 dbid=1509902213 arranque=2026-12-06T14:35:06 scn=9411208
+== 1 · Hijos del cursor SQL_ID ==
+== 2 · Plan real (ALLSTATS LAST) con predicados y variables de enlace observadas ==
+
+PLAN_TABLE_OUTPUT
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SQL_ID: SQL_ID cannot be found
+
+== 3 · Historia del plan en AWR (si la sentencia llegó a una instantánea) ==
+-- ¿Dos plan_hash distintos para el mismo SQL_ID? El plan ha cambiado: playbook PB-3.
