@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E040 hora=2026-12-20T10:29:21Z origen=t8/INC-808_verificar
+== EVIDENCIA contenedor=6238ae479081 dbid=1509902213 arranque=2026-12-20T10:14:05 scn=11443990
+== INC-808 · verificar · alumno E040 · semilla 40
+OK    Incidente INC-808 roto para E040 (semilla 40) el 2026-12-20 10:29 · segmento vetado PREMIUM
+FALLO clientes de la campaña (con segmento y no vetado): hay '0', se esperaba '1200'
+OK    la lista de vetados sigue teniendo su NULL (no se arregla borrando datos) (1)
