@@ -1,0 +1,4 @@
+== EVIDENCIA alumno=E040 hora=2026-12-20T10:18:36Z origen=t8/INC-803_romper
+== EVIDENCIA contenedor=6238ae479081 dbid=1509902213 arranque=2026-12-20T10:14:05 scn=11441927
+== INC-803 · romper · alumno E040 · semilla 40
+Roto: la baja de la cuenta 10140 no termina.
